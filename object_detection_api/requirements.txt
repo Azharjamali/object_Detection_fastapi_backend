@@ -1,0 +1,41 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Settings & validation
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# ML / Computer Vision
+ultralytics==8.3.57
+opencv-python-headless==4.10.0.84
+mediapipe>=0.10.31
+numpy==1.26.4
+Pillow==11.1.0
+torch==2.5.1
+torchvision==0.20.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+aiosqlite==0.20.0
+alembic==1.14.0
+
+# Redis
+redis[hiredis]==5.2.1
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Logging
+loguru==0.7.3
+
+# Python 3.9 compatibility (union type evaluation for Pydantic/SQLAlchemy)
+eval_type_backport==0.2.2
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+httpx==0.28.1
